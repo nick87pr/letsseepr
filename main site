@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO META -->
+  <title>Let’s See Puerto Rico | Custom Day & Night Adventures</title>
+  <meta name="description" content="Build your custom Puerto Rican adventure. Snorkeling, rainforest, caves, and nightlife tours by the hour. Private, personalized experiences in Puerto Rico.">
+  <meta name="keywords" content="Puerto Rico tours, snorkeling Puerto Rico, rainforest tours PR, nightlife tours Puerto Rico, private Puerto Rico adventures">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f1ec;
+      color: #2b2b2b;
+    }
+
+    header {
+      background: linear-gradient(to bottom, #0aa2a2, #047c7c);
+      color: white;
+      text-align: center;
+      padding: 30px 16px;
+    }
+
+    header img {
+      max-width: 180px;
+      width: 100%;
+    }
+
+    h1 {
+      margin: 16px 0 8px;
+      font-size: 1.8rem;
+    }
+
+    section {
+      padding: 32px 16px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .services li {
+      background: #ffffff;
+      margin-bottom: 10px;
+      padding: 14px;
+      border-left: 6px solid #0aa2a2;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      font-size: 0.95rem;
+    }
+
+    .cta {
+      text-align: center;
+      background: #0aa2a2;
+      color: white;
+      padding: 36px 16px;
+    }
+
+    .cta a {
+      display: block;
+      margin: 10px auto;
+      padding: 16px;
+      max-width: 280px;
+      background: white;
+      color: #0aa2a2;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 1.05rem;
+    }
+
+    iframe {
+      width: 100%;
+      min-height: 700px;
+      border: none;
+      border-radius: 8px;
+      background: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Let's See Puerto Rico Logo">
+  <h1>Build Your Custom Puerto Rican Adventure</h1>
+  <p>Day or Night • Snorkeling • Rainforest • Nightlife</p>
+</header>
+
+<section>
+  <h2>Explore Puerto Rico Your Way</h2>
+  <p>
+    Let’s See Puerto Rico offers fully customized private adventures across the island.
+    From crystal-clear snorkeling and lush rainforest hikes to cave exploration and
+    unforgettable nightlife, we design experiences around your schedule, interests,
+    and comfort level.
+  </p>
+
+  <p>
+    Perfect for couples, groups, families, and solo travelers looking to experience
+    Puerto Rico beyond the typical tourist routes.
+  </p>
+</section>
+
+<section class="services">
+  <h2>Our Adventures Include</h2>
+  <ul>
+    <li>Build your custom day or night Puerto Rican adventure</li>
+    <li>Snorkeling, rainforest and nightlife adventures by the hour</li>
+    <li>Personally catered experiences to maximize your island time</li>
+    <li>Different difficulty adventure options</li>
+    <li>Professional equipment</li>
+    <li>We provide everything you’ll need</li>
+    <li>Experienced staff</li>
+    <li>Food included</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Book Your Adventure</h2>
+  <p>
+    Fill out the form below and we’ll help build your perfect Puerto Rico experience.
+  </p>
+
+  <!-- GOOGLE FORM EMBED -->
+  <!-- STEP: Create a Google Form → Click Send → Embed → Paste iframe link below -->
+  <iframe src="PASTE_YOUR_GOOGLE_FORM_EMBED_LINK_HERE"></iframe>
+</section>
+
+<section class="cta">
+  <h2>Instant Contact</h2>
+
+  <!-- PHONE -->
+  <a href="tel:17206568197">📞 Call Nick</a>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/17206568197" target="_blank">
+    💬 WhatsApp Us
+  </a>
+
+  <!-- INSTAGRAM -->
+  <a href="https://instagram.com/letsseepr" target="_blank">
+    📸 Instagram
+  </a>
+</section>
+
+<footer>
+  © 2026 Let’s See Puerto Rico 🇵🇷 | Custom Adventures Across Puerto Rico
+</footer>
+
+</body>
+</html>
